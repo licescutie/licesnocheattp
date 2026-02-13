@@ -1,0 +1,13 @@
+{
+  "itemGroup.licesnocheattp": "Example Mod Tab",
+  "block.licesnocheattp.example_block": "Example Block",
+  "item.licesnocheattp.example_item": "Example Item",
+
+  "licesnocheattp.configuration.title": "Lice's  No-Cheat TP Configs",
+  "licesnocheattp.configuration.section.licesnocheattp.common.toml": "Lice's  No-Cheat TP Configs",
+  "licesnocheattp.configuration.section.licesnocheattp.common.toml.title": "Lice's  No-Cheat TP Configs",
+  "licesnocheattp.configuration.items": "Item List",
+  "licesnocheattp.configuration.logDirtBlock": "Log Dirt Block",
+  "licesnocheattp.configuration.magicNumberIntroduction": "Magic Number Text",
+  "licesnocheattp.configuration.magicNumber": "Magic Number"
+}
